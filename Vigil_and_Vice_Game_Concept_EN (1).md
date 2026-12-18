@@ -1,557 +1,564 @@
 # VIGIL & VICE
 
-## Game Concept and Overview Document
+**Every score leaves a trace.**
 
-> **One world. Two sides. Unlimited power.**
-
-| Information | Definition |
-|---|---|
-| **Title** | Vigil & Vice |
-| **Genre** | Third-person open-world action sandbox, criminal organization management, law-enforcement career progression, and asymmetric online PvP |
-| **Game modes** | Single-player, online co-op, local co-op, and online PvP with criminal and law-enforcement careers |
-| **Structure** | Open world with free-roam activities, operations, and long-term progression; does not rely on a traditional linear campaign |
-| **Creative references** | Grand Theft Auto, Payday, and games focused on base management and organizational growth |
+Game Concept Document
 
 ---
-
-## Title Meaning and Identity
-
-**Vigil & Vice** brings together the two opposing sides of the game's shared world. **Vice** represents the criminal underworld: ambition, illegal enterprise, heists, and the pursuit of wealth and dominance. **Vigil** evokes vigilance, protection, and the law-enforcement side: officers responding to crimes, investigators pursuing suspects, and institutions attempting to preserve order. The title is broad enough to include the military, secret agencies, and extraordinary defenders who enter the conflict as the stakes rise.
-
-The name reflects the game's central structure: players can build power from either side of the law, while their actions shape the same living world.
 
 ## 1. Overview
 
-**Vigil & Vice** is a third-person open-world game built around two playable careers in its online experience. The central criminal sandbox follows a character who begins as an unknown offender and can build a criminal empire through wealth, influence, territory, and organizational power. In online PvP, players may instead pursue a law-enforcement career, progressing from frontline duties to positions of institutional and operational authority.
+| | |
+|---|---|
+| **Genre** | Third-person open-city crime action with cooperative heists and player-driven investigation |
+| **Players** | Cities of up to 1,000 residents, played in sessions of 64 to 128; crews of up to 4 criminals, units of up to 3 officers |
+| **Online structure** | Official, rented, and owned City servers, plus a free Home City for up to 4 |
+| **Platform** | PC |
+| **Business model** | Premium purchase, City rental and ownership with revenue sharing, cosmetic skins only |
+| **Target rating** | Mature |
+| **Setting** | Procedurally generated cities of several archetypes |
 
-The game is not built around a traditional linear campaign. It uses an open-world structure in which players choose activities and shape their progression. The criminal career focuses on developing an organization, managing a base, recruiting a crew, and planning operations. In online PvP, players create characters and choose between that criminal career and a law-enforcement career focused on responding to crimes, advancing through institutional ranks, and qualifying for specialized or extraordinary roles.
+**Vigil & Vice** is a game about crimes that do not end at the getaway. Criminal players plan and execute heists, grow an organization, and fight for a seat among their City’s criminal Dominions. Every job leaves evidence behind: a face on a camera, a shell casing, a plate seen by a witness. Police players follow that evidence, build a case, obtain warrants, and come knocking.
 
-At the beginning, the objectives are modest: rob a small store, make a few hundred dollars, acquire the first pieces of equipment, and survive the police response. As the organization grows, bigger and riskier opportunities become available: banks, heavily protected facilities, large-scale operations, valuable properties, and strategically important locations.
+There is no campaign and no fixed story. A player creates a character and begins a life in crime or in the law. What happens next comes from the plans, partnerships, rivalries, and investigations of other players.
 
-Expansion, however, comes at a cost. The larger and more sophisticated the empire becomes, the more expensive it is to maintain. Employees and crew members need to be paid, facilities require upkeep, equipment must be replaced or upgraded, and new expansions demand increasingly large investments. The player must keep carrying out operations to finance the very organization they have built.
+Criminals win by taking the money and leaving nothing that leads back to them. Detectives win by proving who did it.
 
-The world's response also escalates. Police, special units, military forces, and government agencies may begin pursuing the player. At the most extreme levels, the authorities can turn to fictional superheroes, experimental technology, and gigantic creatures. What begins as a conventional criminal pursuit can end in events of catastrophic scale.
+## 2. Player Fantasy
 
-The central fantasy has two sides: build a criminal organization powerful enough to provoke a response from the world, or pursue a law-enforcement career that can rise from frontline response to command over major forces and extraordinary assets.
+**As a criminal:** “I planned it, we pulled it off, and they still don’t know it was us.”
 
-## 2. Design Pillars
+**As an officer:** “Everyone thought that crew was untouchable. I found the one mistake they made.”
 
-### 2.1. Sandbox Freedom
+## 3. Design Pillars
 
-Players should be able to explore the world, find opportunities, and decide how to spend their time. Not every play session needs to begin with a mandatory mission. Players can drive around the city, look for activities, visit their base, manage the organization, prepare an operation, or simply cause chaos in the open world.
+1. **Every action leaves a trace.** Consequences come from evidence the player can understand, prevent, destroy, or exploit.
+2. **Two complete careers.** Each side has its own action, progression, headquarters, and long-term goals. With AI fill on, neither needs the other to be online.
+3. **Pressure without ruin.** Failure costs money, time, and advantage. No City and no ruleset can delete a character or a headquarters.
+4. **Grounded satire.** The city is exaggerated and darkly funny, but its crimes, tools, and institutions obey consistent rules.
+5. **The city is a stage.** The game is made of what players plan, run, and investigate. The map supports those systems and is not an attraction in itself.
 
-### 2.2. Building an Empire
+## 4. World and Tone
 
-The player does not progress only as an individual. Their organization grows as well. The base, crew, resources, properties, and influence should visibly and functionally demonstrate the empire's development.
+### 4.1 The City as a Stage
 
-### 2.3. An Economy with Rising Costs
+The city must be believable, readable, and full of opportunity. It does not need to be deep. Roughly a quarter of the game’s design effort goes into the city, and the rest goes into planning, operations, investigation, factions, and roleplay. When a more detailed city competes with a better system for players, the system wins.
 
-Making money is necessary, but accumulating a fortune once should not be enough. A larger organization also costs more to operate. Players must balance maintenance, investments, and financial reserves while seeking operations that offer rewards appropriate to the size of their empire.
+The game does not offer unique life stories for thousands of citizens, hundreds of enterable interiors, or pastimes such as golf or bowling. A place exists in the city if players can plan around it, steal from it, run a business in it, meet in it, or investigate it.
 
-### 2.4. Risk and Reward
+### 4.2 Procedural Cities
 
-Smaller crimes offer more modest profits and generally lower risks. Complex operations can yield money, rare items, and valuable strategic resources, but they require more preparation and may trigger a much stronger response from the authorities.
+Every City is generated from a seed when it is created, and the layout then stays fixed for the City’s lifetime. Generation runs in six steps.
 
-### 2.5. Extraordinary Escalation
+1. **Archetype.** The owner or studio chooses a type: coastal port, inland industrial hub, desert resort, or river delta. The archetype sets architecture, climate, and layout rules.
+2. **Districts.** The city is divided into 8 to 12 districts from a set of types: Docks, Financial Row, Old Market, Heights, Strip, Suburbs, Rail Yards, Industrial, and Government Quarter. Each district receives generated traits within its type’s range: wealth, surveillance density, witness cooperation, police presence, and escape routes. A robbery in a wealthy, heavily watched district meets cameras and fast response. The same robbery in a poor district meets witnesses who saw nothing, unless the crew has mistreated them.
+3. **Streets and buildings.** Streets, blocks, and buildings come from modular kits.
+4. **Targets and landmarks.** Targets are placed from heist templates of every tier, each with its own security layout. Landmarks, such as the casino or the port authority, are generated for each City.
+5. **Institutions.** Each Precinct receives a station, and the City receives a courthouse and a holding facility.
+6. **Validation.** Before a City opens, automated checks confirm that every target tier exists in enough districts, every target has at least two viable approaches, roads and routes connect, and escape routes and police coverage are present. A seed that fails is regenerated.
 
-The threat system does not stop with conventional law enforcement. Progression can lead to confrontations with military resources, special agents, superheroes, and gigantic monsters. These events should be rare enough to remain surprising.
+**Seeds by City type.** Official Cities use curated, validated seeds. Rented and owned Standard Cities offer archetype, size, and a choice among validated seeds. Custom Cities accept any seed and the City editor. Seeds can be saved and shared. Every rented or owned City is created from a draft the owner has already seen and tested (see 11.13).
 
-### 2.6. Single-Player and Co-op
+**Portability.** Equipment, heist templates, and rules are shared across all Standard Cities, and only the layout changes. A player’s headquarters interior belongs to the player, and its exterior address is generated in each City. A case that moves to another City is replayed from the scene as rebuilt from the origin City’s seed.
 
-The criminal experience should be playable alone, with AI-controlled companions, or cooperatively with other people. Co-op should be a way to share operations and the empire, not a requirement for progression. Local co-op is also part of the intended design.
+### 4.3 The Living City
 
-### 2.7. Two Sides of the Same World
+Pedestrians and traffic come from a small set of archetypes, such as commuter, shopkeeper, guard, dockworker, and nightlife regular. They exist to serve the game’s systems:
 
-The online experience should allow players to experience the world from opposing perspectives. Criminal players create and expand organizations; law-enforcement players respond to crimes, protect locations, pursue suspects, and build careers within public institutions. Both sides need meaningful progression, varied activities, and long-term goals. The conflict between them is a central online feature rather than a small side activity. However, career choice does not determine a character’s morality or true loyalties: law-enforcement characters may become corrupt, while criminal characters may follow personal principles, protect civilians, or cooperate with authorities.
+- **Witnesses** notice crimes, report them, film them, and remember faces.
+- **Crowds** provide cover and slow pursuits.
+- **Shopkeepers and employees** follow shifts, closing times, and routines that make casing worthwhile and insiders valuable.
 
-## 3. The Open World
+Citizens have no individual personalities or life stories, and schedules are simple: day and night, rush hour, shift change. Named recurring AI figures appear only where a system needs them, such as insiders, informants, hired specialists, and, where AI fill is on, crime bosses. City news turns notable events into headlines.
 
-The game takes place in a fictional world made up of cities, neighborhoods, industrial areas, commercial districts, outskirts, government facilities, private properties, and special locations.
+### 4.4 Places
 
-The world should function as a living environment, not merely as a sequence of arenas for missions. Criminal players can move around freely, find activities, discover opportunities, escape the authorities, visit properties, and observe the consequences of their actions. In online PvP, the same world also supports law-enforcement activity: officers receive reports, respond to incidents, patrol areas, investigate disturbances, and encounter criminal players whose actions create the events they must deal with.
+Enterable places are those with a function. Everything else is a shopfront or an exterior.
 
-The geographic scale grows alongside the player's criminal career. At first, most opportunities are concentrated in a limited urban area. Later, players have reasons to operate in other regions, visit isolated facilities, and reach locations of national or international importance.
+| Place | Purpose |
+|---|---|
+| **Targets** | Banks, jewelers, warehouses, convoys, the port, and others from the heist templates |
+| **Casinos** | Games played with in-game money only; also targets and laundering fronts |
+| **Headquarters and businesses** | Player organizations, front businesses, and operations |
+| **Social hubs** | Bars, clubs, diners, and safehouses where players meet, find partners, plan, and roleplay |
+| **Law facilities** | Stations, courthouse, and holding facility |
+| **Services** | Clinic, garage, and black market |
 
-The world must support progression from a local to a global scale. It may use one continuous region, several connected cities, or separate areas accessed through travel; the concept does not require every location to exist on one continuous map.
+### 4.5 Identity and Roleplay
 
-### 3.1. Map Structure and World-Building Scope
+Players create a character with an appearance, a name, and an optional background. A cover job or a front business gives a criminal an everyday identity, and rank, uniform, and Precinct give an officer one. Phones, radios, and proximity chat are part of the world and leave traces. A character’s criminal record or case history forms the story so far. Factions have names, emblems, and ranks of their own.
 
-The world is a pre-designed environment. Its streets, neighborhoods, buildings, public facilities, businesses, and major landmarks are created as part of the map rather than constructed by players. The intended experience is a dense, functional open world focused on criminal activity, police response, pursuits, property ownership, and player interaction—not a construction sandbox or a full-scale simulation of every building.
+Custom Cities can enable roleplay rules, such as naming conventions and communication restrictions.
 
-The map should prioritize locations that create useful gameplay: roads and routes that support pursuits, districts with distinct risk and opportunity, police stations, courts, prisons, commercial targets, industrial facilities, and purchasable properties. The world does not need the level of interior access or environmental simulation found in the most technically ambitious open-world games. Interiors should be developed where they support a defined activity or player function.
+### 4.6 Scale
 
-A compact, carefully designed region can support substantial variety if its districts, routes, facilities, and activities are functionally distinct. Additional regions or cities can expand the playable world as progression requires.
+The city is dense and compact. At standard size, crossing it by car takes about five minutes, so players meet often. Larger sizes suit larger sessions, and the simplicity of the world makes sessions of 64 to 128 possible.
 
-### 3.2. Property Ownership and Customization
+### 4.7 Tone
 
-Players may purchase or otherwise acquire properties that already exist in the world, including houses, apartments, garages, commercial spaces, and larger buildings. The system does not allow players to build new buildings, streets, or neighborhoods from scratch. Instead, ownership gives players control over selected properties and the ability to customize their interiors.
+The satire targets the city itself: a bank that advertises its security, a mayor who funds the police according to television coverage, a news station that names crews before the police do. The humor comes from institutions and people.
 
-A property's function is not necessarily fixed by its original appearance or location. An apartment in a low-income neighborhood, for example, may remain a personal residence or be converted into a clandestine laboratory. Another property may become a planning room, storage site, workshop, or operational hideout. Larger purchases, such as an entire building, can provide more space and more customization options.
+## 5. Moment-to-Moment Play
 
-Interior customization may include furniture, room layout, equipment, security features, storage, and specialized facilities. Exterior changes may be offered through limited, predefined options where technically and thematically appropriate; they do not amount to free-form architectural construction. The exact range of modifications depends on property type, size, ownership level, and the facilities installed.
+### 5.1 Movement and Stealth
 
-Properties should have both personal and gameplay value. A residence can provide a place to store belongings and customize a character's living space, while an operational property can unlock services or support specific criminal activities. Not every property needs to be useful for crime, and not every residential property should automatically be treated as suspicious by law enforcement.
+Movement is weighty and readable: walk, sprint, crouch, vault, climb low obstacles, and drag bodies or bags. Carried loot slows the player and is visible to others.
 
-In online play, property ownership must be persistent and clearly assigned. Separate instanced interiors, crew-shared properties, and access permissions must be governed by explicit rules that prevent ownership conflicts while allowing authorized law-enforcement actions to interact with criminal properties.
+Stealth is built on attention. Guards and civilians have visible awareness states: unaware, curious, alarmed, and reporting. A player can interrupt someone before the report is completed. Disguises grant access based on behavior as well as clothing: a “maintenance worker” who runs or enters a vault attracts attention.
 
-## 4. Core Gameplay Loop
+### 5.2 Combat
 
-The central experience follows a repeating loop that becomes more involved as the empire grows:
+Combat is third-person and cover-based, with short, dangerous firefights. A few hits put a player down. Weapons differ in noise, recoil, penetration, and the evidence they leave. Downed players can be revived by teammates.
 
-1. **Explore:** travel through the world, find activities, and discover opportunities.
-2. **Choose an operation:** evaluate its potential rewards, difficulty, risk, and required resources.
-3. **Prepare:** select equipment, organize the crew, and make any necessary investments.
-4. **Execute:** carry out the crime or operation, deal with unexpected events, and attempt to secure the objectives.
-5. **Escape:** avoid capture and deal with the authorities' response.
-6. **Collect and manage rewards:** turn the proceeds into money, items, resources, and influence.
-7. **Maintain and expand:** pay the organization's expenses, improve the base, develop the crew, and unlock new possibilities.
-8. **Face a greater challenge:** pursue more complex operations to finance the next stage of the empire.
+Violence is always an option and usually an expensive one. Gunfire shortens police response time, adds charges, and leaves ballistic evidence.
 
-The loop should remain relevant in the late game. Even when criminal players command a huge organization, they should still face expenses, upgrades, ambitious objectives, and threats capable of putting pressure on them. Law-enforcement players have a parallel loop: receive assignments or emergency calls, respond to incidents, complete objectives, earn experience, improve their capabilities, and qualify for positions with greater responsibility.
+Officers carry both lethal and non-lethal equipment: stun weapons, batons, less-lethal rounds, and restraints. Arrests earn significantly more merit than killings. Unjustified lethal force opens an internal review and costs rank progress.
 
-## 5. Criminal Career Progression
+### 5.3 Arrest and Surrender
 
-The player's career begins on a small scale and eventually grows to threaten global stability. The stages below describe the general progression; they are not intended to form a rigid sequence of mandatory missions.
+A suspect can be arrested when downed, stunned, or surrendering. Surrender is a deliberate choice with a benefit: it removes resisting charges and cuts custody time by two minutes. An officer must physically restrain and escort the suspect, giving the crew a window to intervene.
 
-### Stage 1 — Small-Time Criminal
+### 5.4 Driving and Pursuits
 
-The player starts with no real infrastructure, little money, and limited equipment. Activities include small robberies and low-impact crimes. The proceeds help acquire the first resources and establish an initial presence.
+Driving favors control and personality over simulation. Vehicles differ clearly in weight, grip, durability, and how memorable they are. A bright sports car is fast and easy to describe; a delivery van is slow and ignored.
 
-### Stage 2 — Professional Criminal
+Pursuits end when the police lose both sight and identification. Breaking line of sight is the first step. Changing vehicle or clothing and reaching an unwatched area completes the escape. Officers coordinate roadblocks, containment, and helicopter support according to their rank and budget.
 
-The player gains access to more valuable operations, such as bank robberies and other high-value targets. Their reputation grows, police responses become more intense, and investing in a more functional base starts to make sense.
+## 6. Heists
 
-### Stage 3 — Crime Boss
+Heists are the center of the criminal career. Each has four phases.
 
-The player organizes a crew, expands their facilities, and begins leading operations that require preparation and different specializations. The career is no longer purely individual: there is now an organization to manage and finance.
+1. **Casing.** Visit the target, observe shifts and cameras, bribe or befriend insiders. Information gathered here appears in the planning room. Casing can itself be recorded on camera.
+2. **Planning.** Choose approach, entry, exit, roles, vehicles, and equipment.
+3. **Execution.** Manage guards, alarms, cameras, civilians, and the clock. Plans can fail partway and be improvised back into success.
+4. **Aftermath.** Ditch vehicles, clean or destroy evidence, launder money, and decide whether to lie low.
 
-### Stage 4 — Underworld Tycoon
+**Crew roles** are Planner, Tech, Driver, and Muscle. Any player can perform any action; roles provide tools and bonuses. In solo play, hired specialists fill the other roles and accept simple commands.
 
-The organization expands beyond the city. The player acquires properties, increases their influence, confronts rival groups, and begins to need much greater resources to maintain their operation.
+**Example: Harbor Street Savings.** A quiet crew enters through the roof, loops the lobby camera, and drills the vault during a shift change. The slow drill lets them empty only part of the vault. They leave a drill bit pattern and a partial boot print. Both are physical traces, so on their own they cannot support a warrant. A loud crew fires a warning shot, takes the manager at gunpoint, and empties the vault. They earn far more, and leave twelve witnesses, two cameras, shell casings, and a getaway car half the street can describe.
 
-### Stage 5 — Enemy of the State
+Targets vary their guard routes, contents, and security upgrades between jobs, so a solved plan does not stay solved.
 
-The player's activities become a national threat. Government and military facilities, secret projects, and high-impact operations enter the picture. The authorities may deploy special forces and extraordinary resources.
+### The Planning Room
 
-### Stage 6 — Global Threat
+Planning is play. A crew can spend an hour or more in its planning room before it touches a target.
 
-The empire reaches an international scale. Governments and organizations in different regions consider the player a worldwide threat. Responses may include superheroes, experimental technology, and gigantic creatures.
+- **Dossier.** Built from casing and informants: floor plans, camera positions, guard routes, and shift times. Each item shows how reliable it is: confirmed, rumored, or outdated.
+- **Routes.** Entry, exit, vehicles, safehouses, and escape paths are drawn on the map.
+- **Timeline.** Roles, timings, and contingency branches: if the alarm sounds, switch to plan B.
+- **Risk readout.** The board estimates which traces the plan will probably leave, based only on what the crew knows. Unknown cameras are not shown.
+- **Rehearsal.** A training site replicates the target’s template, though not its exact layout.
+- **Lock.** Crew members approve the plan and the split. Saved plans must be revised for new targets.
 
-## 6. The Empire's Economy: Growth Is Expensive
+## 7. Traces and Investigation
 
-The economy is one of the central systems in **Vigil & Vice**. Its fundamental principle is that **the larger the empire becomes, the more expensive it is to maintain and develop**. Players must keep generating revenue to sustain the organization rather than simply becoming rich once and leaving every system running indefinitely.
+### 7.1 The Trace System
 
-### 6.1. Recurring Expenses
+| Trace | Sources | Criminal countermeasures |
+|---|---|---|
+| **Visual** | Cameras, witnesses, phones filming | Masks, disguises, camera loops, unwatched routes |
+| **Physical** | Fingerprints, footprints, casings, blood, tool marks | Gloves, disposable tools, revolvers, cleanup |
+| **Vehicle** | Plates, paint transfer, tire marks, traffic cameras | Stolen or cloned plates, vehicle swaps, chop shops |
+| **Digital** | Phone records, access logs, transactions | Burner phones, signal jammers, slow laundering |
+| **Social** | Informants, insiders, witnesses who recognize someone | Loyalty, fair payment, reputation, not being seen |
 
-The organization has operating expenses that increase with its size and sophistication. These may include:
+After each job, the crew receives a partial debrief listing risks a careful criminal would notice: “A camera across the street was not disabled.” It does not reveal what the police have found.
 
-- **Crew payments:** salaries, contracts, and compensation for members and specialists.
-- **Facility maintenance:** upkeep for the main base, properties, garages, workshops, and other locations.
-- **Supplies and logistics:** replenishment of materials, equipment, and consumable resources used in the game's activities.
-- **Vehicles and equipment:** repairs, upgrades, replacements, and maintenance of the arsenal.
-- **Security and discretion:** abstract investments in protection, secrecy, and reducing the organization's exposure.
-- **Territorial expansion:** costs associated with acquiring, operating, and managing new properties and regions.
-- **Research and development:** funding for technology, upgrades, and special resources available in advanced stages.
+### 7.2 Building a Case
 
-These costs should be clearly presented before the player commits to financial obligations. The goal is to create meaningful decisions, not to surprise players with unexplained charges.
+Cases are created by incidents and by tips. Officers never choose a player by name. Suspects appear as unknown figures until evidence identifies a character.
 
-### 6.2. Development Costs
+1. **Scene.** After an incident, the case team enters a preserved version of the scene and collects traces. A case that begins from a tip starts at the suspected site.
+2. **Analysis.** Officers review footage, interview witnesses, send samples to the lab, and connect items on a case board. Weak or contradictory evidence can point the wrong way.
+3. **Warrant.** The team submits the evidence to the court.
+4. **Operation.** The team executes the warrant through a search, an arrest, or both.
+5. **Verdict.** Admissible evidence determines which charges hold.
 
-In addition to recurring expenses, players must invest to grow. Upgrading the base, expanding the garage, adding new facilities, hiring specialists, unlocking resources, and expanding the organization's reach all require increasingly large investments.
+### 7.3 Warrants and Courts
 
-An upgrade should provide a noticeable benefit, such as greater capacity, new preparation options, access to operations, or improved efficiency in a particular system. Players should understand what they are purchasing and why it may be useful for the next stage of their career.
+The court follows fixed, visible rules, with no human judge and no waiting.
 
-### 6.3. The Financial Pressure of Expansion
+- A **search warrant** requires two different trace types from independent sources linking a suspect or property to the incident. It covers one property and specified items.
+- An **arrest warrant** requires three trace types from independent sources, at least one of which places the suspect at the scene.
+- **Active incidents** need no warrant: officers may arrest someone caught in the act or in continuous pursuit.
+- **Unlawful searches** make the resulting evidence inadmissible and penalize the officer.
 
-Growth should create an interesting financial pressure:
+At trial, each charge is judged separately. The verdict screen shows both sides which evidence convicted, which was rejected, and why. Criminals learn from their mistakes; officers learn from theirs.
 
-- A small organization is inexpensive to maintain, but has limited capacity and access to less profitable operations.
-- A mid-sized organization has more crew members, facilities, and opportunities, but also higher expenses.
-- An international empire offers access to extremely valuable operations, but requires frequent revenue and substantial investment to keep running.
+### 7.4 Fair Play Between Players
 
-This creates a constant tension between **growing now** and **having enough money to sustain what has already been built**.
+- A case expires after six hours of the suspect’s active Standard criminal play. Logging off does not run down the clock.
+- If a suspect moves to another Standard City, the case and its evidence move too. Officers there, or AI detectives where AI fill is on, continue it at normal pace, and the original team keeps merit for the evidence it filed.
+- Warrants against a player can be executed only while that player is online in the City. The warrant team, human or AI, goes to the suspect’s session.
+- The same officer cannot receive two consecutive cases against the same character.
+- Officers see only information attached to their case. They never see live player locations, private messages, inventories unrelated to the warrant, or account identities.
+- Officers cannot investigate characters on their own account or their recent teammates.
+- City owners and administrators cannot view or alter evidence, cases, or verdicts. Removing an assigned officer returns the case to the City’s open cases.
 
-### 6.4. Insolvency Without Unfair Punishment
+## 8. Consequences
 
-If the player cannot cover all expenses, the organization should face gradual and understandable consequences. Some services may become temporarily unavailable, upgrades may be suspended, or certain crew members may stop providing their benefits until they are paid.
+An arrest recovers the loot the suspect is carrying. When the suspect reaches the holding facility, the court delivers a verdict, and the verdict sets the penalty.
 
-The intention is not to destroy hours of progress because of one failed operation. Players need ways to recover: take smaller jobs, reduce expenses, postpone expansions, or reorganize their operation.
+| Charge level | Examples | Custody | Financial and business penalty |
+|---|---|---|---|
+| **Minor** | Theft, store robbery | 5 minutes | Fine |
+| **Serious** | Bank robbery, armed robbery | 10 minutes | Seizure of proceeds and illegal equipment |
+| **Major** | Cartel or Network scores, attacks on officers | 15 minutes | Seizure, and one front business suspended for two business days |
 
-The system should encourage planning without turning maintenance into a tedious routine or an unavoidable punishment.
+**Limits on loss.** Fines and cash seizures together never exceed 20% of liquid cash or the proceeds of the charged crimes, whichever is lower. Carried loot is separate. Headquarters, skills, and permanent upgrades are never removed. Seized vehicles can be bought back.
 
-### 6.5. Income and Rewards
+**Custody is playable.** Time counts only while the player is in the holding facility. Players can pay a release fee in game money to leave immediately, work to shorten the stay, trade information with other inmates, recruit contacts, or attempt a short escape. A successful escape ends custody but leaves the character wanted, with harsher charges if caught again. Crewmates can ambush the escort before the prisoner reaches the holding facility.
 
-Money can be earned through different activities and operations. Rewards increase with the value and difficulty of the objectives. In addition to cash, some operations may grant special items, rare equipment, research resources, information, or other valuable assets.
+Disconnecting during a chase or raid leaves the character in the world for 60 seconds.
 
-A variety of rewards prevents all progression from depending on repeating whichever activity pays the most. Some operations may be worthwhile because they provide a specific item needed for an upgrade, while others are attractive because they offer a large cash payout.
+## 9. Criminal Career
 
-## 7. Operations, Crimes, and Rewards
+### 9.1 Progression
 
-Criminal activities are the main source of income and progression. They should vary in scale, duration, difficulty, preparation, value, and the intensity of the authorities' response.
+| Tier | Organization | Typical targets | New systems |
+|---|---|---|---|
+| **1. Crew** | You and a garage | Stores, pawn shops, cargo vans | Casing, basic tools, first hires |
+| **2. Syndicate** | Specialists and front businesses | Banks, jewelers, warehouses | Laundering, insiders, district influence, operations |
+| **3. Cartel** | Presence across districts | Armored convoys, casino, port customs | Rival crews, territory, corrupt AI contacts |
+| **4. Network** | Citywide power | Federal reserve vault, military research depot | Multi-district operations, the bid for a Dominion seat |
 
-### 7.1. Small-Scale Activities
+### 9.2 Headquarters and Crew
 
-At the beginning, players encounter simple, low-paying activities such as small robberies and holdups of modest establishments. These activities help fund the first pieces of equipment and expenses.
+Each criminal owns a separate organization and headquarters. Crews agree on the split of each score in the planning room. The headquarters begins as a rented garage with a basic planning table, and grows through interior upgrades: a full planning room, armory, workshop, vehicle bay, laundering office, and lounge. Each room adds a real capability.
 
-### 7.2. Mid-Tier Operations
+Hired specialists have skills, fees, personalities, and loyalty. An underpaid or abandoned specialist may quit, demand more, or talk to the police.
 
-As players gain resources, larger operations become available, such as bank robberies and other high-value targets. They require more preparation, may involve a crew, and provide rewards that allow players to expand the base and support a growing organization.
+### 9.3 Economy
 
-### 7.3. Advanced Operations
+Upkeep is charged once per **business day**, which equals 45 minutes of active criminal play. Time offline or in custody does not count.
 
-In later stages, players gain access to heavily protected targets, special facilities, and large-scale operations. These activities should have their own challenges, varied objectives, and more serious consequences. Rewards must reflect the investment and risk involved.
+| Tier | Upkeep per business day | Total take per major score, before the split |
+|---|---|---|
+| Crew | $1,500 | $6,000–12,000 |
+| Syndicate | $12,000 | $40,000–90,000 |
+| Cartel | $60,000 | $200,000–450,000 |
+| Network | $200,000 | $700,000–1,500,000 |
 
-### 7.4. Extreme-Level Operations
+Upkeep is meant to force choices, not repetition. The player decides between a larger crew and better equipment, a risky score now and a safer one later, or a second front business and a lower profile.
 
-At the highest stage, the player may attempt to break into a secret military facility inside a bunker on an island in the middle of the ocean. Among the assets held there is a weapon of mass destruction that could be sold on the game's fictional black market.
+Money is one reward among several. Specific jobs yield blueprints, insiders, codes, and vehicles that cannot be bought.
 
-This example represents the peak of the escalation: an operation with extraordinary value, global consequences, and an authorities' response that may involve superhuman resources or a gigantic creature.
+**Insolvency** suspends services gradually: first research, then specialists, then front businesses. Small jobs remain available and cost nothing to prepare. Paying the debt restores what was suspended.
 
-### 7.5. Rewards Beyond Money
+### 9.4 The Criminal’s Code
 
-Rewards may include:
+How a crew behaves changes how the city treats it. A crew that avoids harming civilians finds fewer willing witnesses and more willing insiders. A violent crew collects protection money faster and attracts informants. No code grants legal immunity.
 
-- Cash and high-value assets.
-- Rare equipment and special items.
-- Vehicles and exclusive upgrades.
-- Resources for base development.
-- Technology and fictional research materials.
-- Information and opportunities that unlock new operations.
-- Increases in reputation, influence, or territorial presence.
+### 9.5 Operations
 
-Rare items should not simply be stronger numerical versions of ordinary equipment. Some may unlock new customization, preparation, or progression possibilities.
+Heists are bursts. Operations are slow burns that run for days and make money with every cycle. They unlock at the Syndicate tier and grow with each tier after it.
 
-### 7.6. Heists as Multi-Stage Operations
+**Types.** Drug supply chains, smuggling routes, protection rackets, counterfeiting, and illegal gambling. The game treats each as a chain of abstract steps: supplies, production or acquisition, distribution, and laundering.
 
-Major robberies in **Vigil & Vice** should follow the depth and mission structure associated with games such as *Payday*. A heist is not a simple interaction that starts when the player reaches a location. It is a demanding operation in which preparation, crew coordination, awareness, and decisions during the event determine how it unfolds.
+**Lifecycle.**
 
-Before an operation, players should be able to review available information, choose equipment, select crew members, and decide what kind of approach they want to attempt. The quality and completeness of their information can affect how much they know about the location and the risks involved. Crew members can fill complementary roles—such as leadership, technical support, negotiation, driving, surveillance, or direct support—so that team composition and coordination matter. In solo play, AI companions can fill the roles required by an operation.
+1. **Setup.** Choose a site, equipment, staff, and supply route.
+2. **Cycles.** A cycle is one business day of active play by any crew member. Each cycle produces income and leaves small traces: vehicle trips, phone records, cash deposits, and neighbors who notice something. Nothing accrues while the crew is offline.
+3. **Exposure.** Traces accumulate. Witnesses, informants, and detectives can connect them, and a tip may start a case.
+4. **Closure.** The operation ends in a raid, a sale, or a shutdown chosen by the crew.
 
-During a heist, players may need to manage several systems at once, including: cameras and surveillance, alarms and security alerts, hostages and civilian panic, access restrictions, crew roles, changing objectives, and the time available before the response escalates. These systems should create pressure and meaningful decisions rather than functioning as decorative obstacles.
+**Levers.** Scale raises income and visibility together. Varied routes, cover businesses, slower laundering, paid loyalty, and corrupt AI contacts, once unlocked, lower exposure and output. A careful operation earns less and lasts longer.
 
-The game should support different approaches to the same target. A coordinated crew might complete a bank robbery quietly, avoid raising an alarm, and leave before the authorities realize what happened. Another crew might choose a loud assault, trigger an immediate emergency response, and fight its way through a much more dangerous escape. Neither approach should be a simple reskin of the other: stealth should emphasize control, timing, and avoiding escalation, while a loud approach should create more direct confrontation, greater pressure, and potentially different rewards or consequences.
+**Longevity.** Each operation tracks its days running. The season’s longest-running operation that stays uncaught earns recognition in the rankings.
 
-The operation should also be dynamic. A mistake can change the situation: an alarm may be triggered, civilians may panic, a crew member may be compromised, or the police response may arrive earlier than expected. Players should be able to adapt rather than being forced to restart whenever the plan goes wrong.
+## 10. Law Enforcement Career
 
-A successful heist depends on knowing the operation, understanding the crew's responsibilities, and reacting well under pressure. The intended contrast is clear: a skilled team can rob a bank without anyone noticing, while a poorly coordinated team may turn the same robbery into a chaotic confrontation.
+### 10.1 The First 30 Minutes
 
-## 8. Wanted System and Threat Classification
+The first session is a guided mission with AI suspects. It teaches the full police loop and requires no other player.
 
-**Vigil & Vice** uses two independent indicators to represent the world's response to the player.
+| Time | Activity |
+|---|---|
+| 0–5 min | Training: movement, restraints, evidence collection |
+| 5–12 min | Respond to an AI store robbery and make an arrest or pursue |
+| 12–22 min | Work the scene, find that a second suspect escaped, and identify them |
+| 22–30 min | Request a warrant and lead the search of the suspect’s apartment |
 
-### 8.1. Wanted Level
+Afterward, the new officer chooses a Precinct. The browser highlights the one currently recruiting.
 
-This represents the intensity of an active pursuit. As the player commits crimes and attracts the authorities' attention, their wanted level increases. The response may begin with police officers and patrol cars, then escalate to helicopters, special units, military vehicles, and other forces.
+### 10.2 Progression
 
-The wanted level can decrease when the criminal player escapes, hides, and breaks off an active pursuit. It represents immediate law-enforcement attention, not the broader long-term assessment represented by threat classification.
+| Rank | Role | Unlocks |
+|---|---|---|
+| **Officer** | First response and basic cases | Patrol, pursuit, arrests, scene collection |
+| **Detective** | Organized crime cases | Surveillance, informants, financial records |
+| **Unit Lead** | Runs a case team | Stakeouts, undercover AI agents, tactical raids |
+| **Commander** | Leads a division of a Precinct | Allied officers, citywide operations, task forces |
+| **Chief** | Leads a Precinct | The Precinct seat, Precinct budget and recruitment |
 
-### 8.2. Threat Classification
+Rank widens the scope of cases; it does not override the rules of evidence. Commanders and Chiefs can still take the field.
 
-This represents how dangerous a criminal player and their organization are considered on a broader scale. It is influenced by the scale of their operations, accumulated resources, organizational expansion, and the impact of their actions. Unlike wanted level, it does not depend on whether a pursuit is currently active.
+### 10.3 The Case Unit
 
-This classification does not disappear simply because the player evades the police. Even without an active pursuit, they may still be considered a regional, national, or global threat.
+Officers grow a case unit as criminals grow an organization. Each officer starts with a personal case unit and upgrades its forensics lab, evidence room, motor pool, intelligence desk, and tactical team, recruiting AI staff with their own specialties. At Commander rank, the unit becomes a division of the officer’s Precinct, the faction every officer belongs to (see 11.6).
 
-### 8.3. Escalating Responses
+Closing cases earns **merit** for rank and **budget** for the unit. Patrol and basic cases are free; advanced operations spend budget. Weak cases, property damage, civilian harm, and unlawful searches reduce funding. Arrests without convictions earn little.
 
-The authorities may respond at different levels:
+Each account holds one Standard criminal and one Standard officer. They progress separately and cannot exchange money, items, or case information through the game.
 
-1. Local police and conventional units.
-2. Special units and expanded response forces.
-3. Military forces and government agencies.
-4. Secret organizations, experimental technology, and individuals with extraordinary abilities.
-5. Fictional superheroes and exceptional containment resources.
-6. Gigantic creatures and catastrophic-scale threats.
+### 10.4 The Briefing Room
 
-Escalation does not need to happen in the same order every time or during every pursuit. The game should vary its responses according to context and avoid sending a giant monster into every play session. Rarity and unpredictability help preserve the impact of these events.
+Investigations are planned too. A case unit has a briefing room with a case board, a surveillance schedule, and a raid plan in which roles, entry points, and timing are assigned. A risk readout shows what the suspect might notice. Detectives use informants, financial records, and surveillance to find patterns in operations before a case exists.
 
-## 9. Criminal Headquarters
+## 11. Cities
 
-The headquarters is a specialized property that serves as the operational and administrative center of the empire. It is acquired from the pre-existing world and then customized or upgraded; it is not a building that the player constructs from the ground up. It is where players organize resources, prepare operations, and track the growth of their organization.
+### 11.1 A City Is a Server
 
-Planned areas include:
+Each City is a persistent, procedurally generated city with room for up to 1,000 residents, all of whom can be online at once. Players find Cities through a server browser showing name, residents online, ruleset, session size, AI fill, language, region, and ping. They can filter, favorite, and apply for residency.
 
-- **Arsenal:** acquisition, storage, and customization of equipment.
-- **Garage:** storage, acquisition, and customization of vehicles.
-- **Operations room:** access to opportunities, objectives, and available activities.
-- **Crew area:** management of organization members, their roles, and their equipment.
-- **Workshop:** upgrades and customization for vehicles and equipment.
-- **Additional facilities:** areas that can be unlocked or upgraded as the organization grows.
+| City type | Who runs it | Cost | Ruleset | Availability |
+|---|---|---|---|---|
+| **Official** | The studio | Included | Standard | Always public |
+| **Rented** | A player or group | Paid for 1, 7, 30, or 90 days | Standard or Custom | For the rental period |
+| **Owned** | A player or group | One-time purchase | Standard or Custom | For the life of the online service |
+| **Home City** | Each player, for up to 4 people | Included | Standard | While its host or an invited friend is in it |
 
-The headquarters should evolve both visually and functionally through interior renovations, installed facilities, equipment, and available predefined upgrades. A modest property may eventually become a sophisticated operational center. Its appearance and functionality communicate the progress the organization has made, while remaining consistent with the rule that players customize existing buildings rather than construct new ones.
+A City that uses the Standard ruleset is a **Standard City**, whether it is Official, rented, owned, or a Home City. A player can be a resident of several Cities.
 
-Expanding or upgrading the headquarters also increases recurring expenses. A larger or more capable facility may provide new advantages, but it costs more money to maintain.
+**Rental.** When a rental ends, the City is archived with its settings and history, and renewing restores it.
 
-## 10. Game Modes and Online Careers
+**Ownership.** An owned City never needs renewal. After 30 days without players it goes dormant, and the owner can reactivate it at no cost. If the online service is to close, owners receive at least 12 months’ notice.
 
-**Vigil & Vice is intended to support four formats: single-player, online co-op, local co-op, and online PvP.** The PvP mode expands the game beyond cooperative criminal activity by allowing players to create characters and choose between criminal and law-enforcement careers.
+**Creation.** A City is never generated at the moment of purchase. It is created exactly as the owner saw it in a draft (see 11.13).
 
-### 10.1. Single-Player
+**Earnings.** Owners of Rented and Owned Cities share in the revenue those Cities bring in (see 13.3). They also hold administrator powers (see 11.14).
 
-Players can experience the criminal sandbox alone. Their organization may include AI-controlled companions, hired or unlocked through progression. These characters can have their own specializations, attributes, and equipment.
+The Home City is a private space for learning and playing with friends. It has no Dominions or Precincts, and AI fill is always on.
 
-Single-player should not feel like an incomplete version of co-op. The main operations and systems must work with one player, providing suitable alternatives when an activity would normally require more crew members.
+### 11.2 Sessions
 
-### 10.2. Online Co-op
+A City is played in sessions of **64, 96, or 128 players**, a size the owner chooses. Sessions open and close with demand. Players join their partners’ session when a place on their side is free, and queue when it is not.
 
-Players can form a crew with other people over the internet. Participants can work together to prepare and execute operations, divide responsibilities, and contribute to the organization's development.
+| Shared by the whole City | Local to each session |
+|---|---|
+| Dominions, Precincts, and their seats | Pursuits and firefights |
+| District influence and landmark ownership | Heist targets and their current state |
+| Cases, criminal records, and property | Traffic, civilians, and weather |
+| News and rankings | Who the player can meet |
 
-Online co-op should allow friends to share the sandbox activities without making other players a requirement for accessing the main content.
+Each landmark can be contested in only one session at a time, so the City never records two owners.
 
-Base ownership, progression, reward distribution, and organizational persistence must follow explicit rules that prevent cooperation from creating unfair conflicts over money, items, or progress.
+### 11.3 City Composition and Session Limits
 
-### 10.3. Local Co-op
+A City reserves places for each side, so neither can crowd out the other.
 
-The game supports local co-op for two or more people playing on the same device. The visual implementation—split-screen or another shared-camera solution—and the supported player count are not yet fixed.
+| Reference City | Places | Factions | Faction limit |
+|---|---|---|---|
+| Outlaws | 700 | 4 Dominions | 100 active members each |
+| Law | 300 | 4 Precincts | 75 active members each |
 
-Local co-op should allow participants to cooperate in activities and operations, contributing to the same criminal experience. The interface, action readability, and performance must be planned around several players appearing on screen at the same time.
+An active member is one who has played in the last 14 days. Dominions hold at most 400 outlaws, so at least 300 outlaw places remain for independent crews. Every officer belongs to a Precinct. Law places stay reserved even when empty. These figures are the reference configuration, and each City sets its own within limits.
 
-Local co-op is primarily intended for the cooperative criminal sandbox. Whether local players can also connect to online PvP sessions has not been defined.
+Sessions follow the same principle.
 
-### 10.4. Online PvP: Criminals vs. Law Enforcement
+| Session size | Outlaw places | Law places |
+|---|---|---|
+| 64 | 44 | 20 |
+| 96 | 66 | 30 |
+| 128 | 88 | 40 |
 
-Online PvP is a major part of the game's vision, not merely an optional competitive playlist. Players create their own characters and choose which side of the law they want to serve. One career is focused on building a criminal organization; the other is focused on enforcing the law and advancing through the institutions responsible for responding to the growing criminal threat.
+Three law places in each session are held for warrant teams arriving from other sessions. No single faction may take more than 40% of its side’s places in a session.
 
-#### Rank-Gated Law-Enforcement Authority and Investigation
+### 11.4 AI Fill
 
-Law-enforcement progression determines not only a character's rank and equipment, but also which institutional actions and gameplay systems that character is authorized to access. A player's ability to investigate another player is not automatically granted by choosing the law-enforcement career. It is restricted by role, rank, training, and the character's current institutional position.
+The owner decides whether bots fill places that real players leave empty.
 
-A newly recruited or ordinary patrol officer focuses on immediate, visible law-enforcement duties: responding to active incidents, pursuing suspects, controlling scenes, protecting civilians, making arrests when there is a defined legal basis, and supporting authorized investigations. A regular patrol officer cannot independently open a persistent investigation into another player, access specialized investigative databases, conduct covert surveillance, or request advanced investigative measures simply because they suspect someone.
+- **On:** AI crews, officers, and recurring crime bosses take empty places and leave as people join. AI detectives work open cases, including when no human officer is available.
+- **Off:** only people play those roles. Cases wait for human officers and expire normally. In Standard Cities, a score pays 40% of its value while no human officer is online in the City, because it carries little risk.
 
-Dedicated investigators and detectives unlock investigative responsibilities through career progression, required experience, and appropriate rank or appointment. Their authorized activities may include collecting and connecting evidence across incidents, building case files, interviewing witnesses, identifying patterns, and submitting requests for legally controlled investigative measures. Higher-level specialized roles, such as secret-service or intelligence agents, may gain access to sensitive, covert, or inter-agency investigations. These roles are not just higher-stat versions of ordinary officers: they have distinct permissions, responsibilities, tools, and oversight.
+Civilians, guards, routine police response, and hired specialists are part of the world and are always present. Bots cannot hold titles or appear in rankings. Official Cities keep AI fill on.
 
-The progression system should therefore use **role-based access gates** in addition to level requirements. Reaching a numerical level alone does not automatically grant every ability. The player must reach the appropriate career branch, rank, training milestone, or appointment. Conversely, holding a title should not grant powers outside that role's jurisdiction. A patrol officer cannot perform intelligence operations; an investigator cannot automatically command a tactical response team; and a secret-service agent should not have unlimited authority to investigate any player for any reason.
+### 11.5 Meeting Partners
 
-Investigations must also have a legitimate in-game basis. Specialized personnel should need evidence, documented incidents, witness information, or other defined leads before opening or escalating a case. Their access to investigative tools and sensitive player information should be limited to authorized cases and logged by the game. This prevents high-ranking players from using investigative privileges to harass, monitor, or target others without cause. Abuse of authority can trigger internal review, loss of access, disciplinary consequences, or other defined sanctions.
+Co-op starts in the street. A player who walks up to another can offer a partnership. If the other player accepts, they become partners: criminals form a crew of up to 4, and officers form a unit of up to 3. Partners stay on each other’s list and agree on the split of each score before it starts.
 
-The same principle applies across the entire law-enforcement career: progression unlocks capabilities in stages, and a character's current role determines which of those capabilities they can actually use. Rank names, career branches, level thresholds, training requirements, investigative permissions, and oversight procedures are defined as unresolved design decisions in the final section.
+An offer is delivered only to a player in the same career. Otherwise the sender sees the same “no answer” as for an ignored offer, so partnership requests cannot be used to unmask criminals. Players can block others or turn offers off.
 
-#### Character Creation, Multiple Characters, and Career Choice
+### 11.6 Dominions and Precincts
 
-At the beginning of an online law-enforcement or criminal career, players create a character and choose a side. Character creation should allow visual customization and a degree of personal identity without granting unfair gameplay advantages. Each character has their own career, legal record, custody status, equipment, properties, and progression unless a specific system is explicitly account-wide.
+Each City holds several competing factions on each side, so the power at the top is shared by a handful of rivals, never by one player.
 
-Players begin with a limited number of character slots. As their account reaches defined progression milestones, they can unlock additional slots and create more characters. This gives experienced players room to explore different careers, play different roles, or maintain separate criminal and law-enforcement characters without having to erase an existing character. Starting slot count, unlock thresholds, and maximum number of slots are unresolved progression and balancing decisions.
+**Dominions** are criminal factions. Each has one seat, held by its leader, and a member limit.
 
-Multiple characters also provide continuity when one character is arrested or serving a sentence: the player may switch to another available character and continue playing while the imprisoned character remains in custody. The original character's sentence and legal case continue according to the persistent world clock; switching characters does not cancel, pause, or shorten them. A character who is imprisoned, wanted, or a fugitive remains in that state when the player returns to them.
+- **Claiming a seat.** A vacant seat can be claimed by a Network-tier player who leads at least two districts. Competing claims are settled at Succession.
+- **Succession.** A Succession Night takes place weekly at a time the owner sets. Each seat’s holder defends it against the top challenger in a dedicated session, with up to 12 players a side and 8 officers. A deputy or crewmate can defend for an absent holder. If nobody defends, the seat passes. The first Succession of a season is in week 3.
+- **Downfall.** A conviction on a major charge strips the leader of the seat. The Dominion continues under its top-standing member until the next Succession.
+- **Membership.** Leaders and lieutenants invite players. Members share a faction channel, discounts on a common armory, and planning tools. Independent crews can stay unaligned.
+- **Reward and cost.** The holder gains the Dominion headquarters, their name in City news, and a 10% tax on AI-run businesses in the districts the Dominion leads. Upkeep rises by half, and cases against the leader pay officers double.
 
-Character switching must not become a way to evade consequences or transfer advantages improperly. Characters should have separate criminal records and individual property and inventory ownership unless shared ownership is deliberately supported. Moving money, contraband, evidence, vehicles, or restricted equipment between characters should be governed by explicit transfer rules and should not allow players to hide assets or bypass seizures and court orders. The player may change which character they control, but cannot switch factions in the middle of an active encounter.
+**Precincts** are the law’s factions. Each has one seat, the Chief, and a member limit.
 
-#### Criminal Players
+- **Choosing a Chief.** A weekly Review selects the Commander with the best merit record. A Chief can be removed for misconduct.
+- **Membership.** Every officer belongs to one Precinct and can change once per season. Members share a central archive of closed cases, training, and recruitment support.
+- **Rivalry.** Precincts compete in rankings for merit and closed cases, and recruit new officers with the bonuses described in 11.7.
+- **Task forces.** The Chief of the lead Precinct on a Dominion under Watch directs the task force against it. When evidence in a case points to a Dominion, the case goes to that task force, and its members rotate.
 
-Criminal players follow the core **Vigil & Vice** progression: they take on jobs, plan heists, build crews, acquire equipment, expand a base, and grow their criminal empire. In public or dedicated PvP sessions, their actions can generate incidents that law-enforcement players are able to receive and respond to. Criminal players may be trying to complete an objective, secure valuable items, and escape before they are arrested or stopped.
+One account can hold only one seat at a time. Losing a seat never removes the player’s organization or headquarters.
 
-#### Law-Enforcement Players
+### 11.7 Counterweight
 
-Law-enforcement players follow a parallel gameplay loop. They may be on patrol, handling assignments, or waiting for dispatches. When a robbery or other criminal incident is reported, eligible officers can receive the call, travel to the location, assess the situation, and attempt to stop the criminal players. Depending on the event and the rules of the encounter, the objective may be to arrest suspects, prevent their escape, protect civilians, or secure the scene. If an encounter escalates into a violent confrontation, the game may also allow law-enforcement players to use lethal force, with the rules and consequences of that decision defined by the specific mode and situation.
+Counterweight is the system that stops either side from suppressing the other. It measures how far outlaws outnumber officers online in the City, compared with the reserve ratio, and adjusts rewards and appeal for the weaker side.
 
-Responding successfully earns experience, reputation, and career rewards. Officers can progress through ranks, unlock new responsibilities, gain access to specialized units, and eventually take on leadership roles. A possible progression ladder could begin with a patrol officer, advance through experienced officers and detectives, continue into specialized units and supervisory positions, and eventually allow the player to command an entire precinct. At that point, the player can coordinate officers, assign resources, and direct responses to incidents rather than participating only as an individual officer. Further advancement may open transfers or recruitment into state-level and federal organizations, followed by military and intelligence careers.
+**Pressure** is measured over a rolling week. At the reference ratio of 700 outlaw places to 300 law places, pressure is 1.0. At peak hours, 490 outlaws and 140 officers online give a ratio of 3.5 to 1, against a reserve ratio of about 2.3 to 1. That is a pressure of 1.5.
 
-#### Morality, Corruption, and Double-Agent Gameplay
+| Level | Pressure | Every officer | Lead Precinct | City |
+|---|---|---|---|---|
+| **1** | 1.15 and above | +15% merit XP | +10% case budget | Public recruitment notice in the server browser |
+| **2** | 1.4 and above | +30% merit XP; lab results 25% faster | New officers earn +50% XP for 14 days and start with a full loadout | Faster AI backup response, where AI fill is on |
+| **3** | 1.8 and above | +50% merit XP; lab results 50% faster | Double case budget against the Dominion on Watch, plus extra AI staff | Federal task force joins operations against the Dominion on Watch, where AI fill is on |
 
-A character's career and institutional role do not automatically define their moral alignment or personal loyalty. **Vigil & Vice** should allow players to make choices that conflict with the expectations of their chosen faction. A law-enforcement character may become corrupt, while a criminal character may follow a personal code, protect civilians, reject certain crimes, or secretly assist law enforcement. These are playable directions within the two-sided world, not automatic changes to the character's career.
+**The Watch.** The Dominion with the highest strength is placed under Watch each week. Strength combines active members online, tier, district influence, and recent major scores. The Precinct with the fewest active officers becomes the lead Precinct. A small Precinct facing a large Dominion becomes the best place for a new officer to start.
 
-A corrupt law-enforcement character may misuse their position for personal gain or to benefit a criminal organization. Depending on their role and access, possible activities may include accepting bribes, leaking restricted information, warning criminals about planned operations, manipulating or suppressing evidence, protecting selected suspects, or abusing institutional resources. Access to these actions must depend on rank, role, and opportunity: a patrol officer should not automatically have access to confidential case files or the authority to alter an investigation. Corruption should also carry risks. Suspicious patterns, informants, audits, inconsistencies in case records, or evidence of unexplained payments may expose the character to investigation, loss of authority, dismissal, arrest, or other consequences.
+**Underworld Windfall** is the reverse. When officers outnumber outlaws well beyond the reserve ratio, pressure falls below 0.85, and outlaws receive +15% score payouts and +15% XP. Below 0.7, they receive +30% XP, +25% payouts, and lighter patrol density.
 
-A criminal character with a personal code may choose to avoid harming civilians, refuse particular contracts, help victims, provide information about more dangerous criminals, or cooperate with investigators in exchange for protection or other negotiated benefits. These choices should not erase the character's criminal record or automatically make them legally innocent. The character remains part of the criminal career unless a defined in-game process changes their status. Their conduct may affect reputation, the willingness of certain contacts to work with them, available opportunities, and how law-enforcement characters assess information they provide.
+**Rules.**
 
-The system may also support **undercover and double-agent roles** in both directions. An authorized law-enforcement character could infiltrate a criminal organization, build credibility, gather evidence, and transmit information to an assigned investigative unit. Conversely, a criminal character could cultivate a source inside law enforcement, recruit a corrupt officer, or pose as a cooperating informant while secretly serving criminal interests. A double agent may maintain relationships with both sides, but should not receive unrestricted access to every system or be able to switch allegiance instantly whenever it is advantageous.
+- Counterweight counts only people, never bots.
+- Counterweight changes progression speed and appeal. It never changes evidence thresholds, verdicts, or custody times.
+- Levels rise quickly and fall only after 48 hours of recovered balance, so players do not time their joining around them.
+- Buffs apply to the career that receives them and cannot be converted into progress in the other.
+- Current levels, buffs, and the lead Precinct are visible in the server browser and in City news, so new players can see where they are most needed.
 
-Infiltration requires a credible process. Access should be gated by an appropriate career branch, rank or criminal progression, a defined assignment or opportunity, and the trust of the group being infiltrated. Trust should be earned through actions and may be damaged by suspicious behavior, failed assignments, or information leaks. The game must define what information an undercover player can access, how they communicate with their actual allies, what happens if their cover is exposed, and whether the role is available in open-world sessions, dedicated operations, or both. The system should avoid giving undercover players automatic access to private inventories, player communications, or unrelated account information.
+### 11.8 Customization
 
-These mechanics must preserve meaningful counterplay. Corruption cannot become a way for police players to sabotage every investigation without detection; an honorable criminal cannot gain immunity from arrest simply because they have a sympathetic code; and an undercover character cannot force other players into a roleplay scenario without their participation rules being clear. Allegiance, conduct, evidence, and legal status should be tracked separately. A character may be morally principled but legally wanted, institutionally employed but corrupt, or trusted by one faction while secretly serving another.
+Every owner chooses the ruleset when creating the City. A Standard City can never become Custom, or the reverse.
 
-The moral-conduct model, corruption opportunities, undercover assignments, trust rules, detection methods, rewards, and penalties remain unresolved. These systems must deepen the existing criminal-versus-law-enforcement conflict rather than replace the two careers with unrestricted faction switching.
+| Setting | Standard | Custom |
+|---|---|---|
+| Name, emblem, description, City news | Yes | Yes |
+| Public, password, or approved-list access | Yes | Yes |
+| Administrators, kicks, bans | Yes | Yes |
+| Time of day, weather, local events | Yes | Yes |
+| Session size and AI fill | Yes | Yes |
+| Succession day and time | Yes | Yes |
+| Law and outlaw places, faction count and limits | Locked | Adjustable |
+| Counterweight levels and values | Locked | Adjustable |
+| Economy, upkeep, rewards | Locked | Adjustable |
+| Police response and AI crime density | Locked | Adjustable |
+| Evidence thresholds and custody times | Locked | Adjustable |
+| Weapons, vehicles, available careers | Locked | Adjustable |
+| Archetype, size, and seed | Validated options | Any seed |
+| City editor: targets, security, roadblocks, props | No | Yes |
+| Roleplay rules | Off | Adjustable |
+| Season length and resets | Official calendar | Adjustable |
 
-#### Investigation, Search Warrants, and Arrest Authority
+The City editor modifies the generated map. It does not add streets or buildings. Settings can be saved as presets and shared. Changes to session size, rewards, rules, or layout take effect after an announced restart.
 
-The law-enforcement career includes player-driven investigations. A criminal player may become the subject of an investigation without being notified and may continue playing normally until law enforcement obtains a lawful basis to intervene. Suspicion alone does not automatically authorize officers to enter a private property, search it, or arrest its owner.
+### 11.9 Characters and Progression
 
-Investigations should be built from discoverable evidence and documented actions. Depending on the crime, evidence may include witness statements, surveillance footage, physical evidence, records, observed criminal activity, or information obtained during other authorized operations. The game should distinguish a lead or suspicion from evidence that can support a formal request or be presented at trial.
+- **Standard career.** Money, equipment, headquarters, rank, and criminal record belong to the account and travel between all Standard Cities, including Official and Home Cities.
+- **Custom career.** Each Custom City has its own local characters. Nothing earned there can leave.
 
-A **search warrant** authorizes a defined search of a specified property for specified evidence or objects. It is not, by itself, an arrest warrant and does not automatically authorize officers to arrest everyone present. An **arrest warrant** authorizes the arrest of a named suspect when the required legal threshold has been met. These are separate authorizations with separate purposes. Warrants govern planned investigative interventions; an arrest during an active incident may instead rely on a separately defined immediate legal basis and remains subject to review. The game may simplify the underlying legal procedure, but these distinctions must remain clear to players.
+This lets owners reshape their City without turning it into a shortcut for the Standard career. In password, approved-list, and Home Cities, cases against players pay the same as AI cases, which removes the incentive to stage arrests among friends.
 
-The intended procedure is:
+### 11.10 Property and Territory
 
-1. **Lead and investigation:** officers identify a possible connection between a player, a crime, and a location. They gather evidence through permitted investigative activities.
-2. **Evidence review:** the investigation system evaluates whether the collected material is relevant, sufficiently reliable, and connected to the suspected offense. A suspicion or an unsupported accusation is not enough.
-3. **Warrant request:** when the evidence meets the required threshold, authorized officers submit a request for a search warrant, an arrest warrant, or both, depending on the intended action.
-4. **Judicial decision:** the request is approved, rejected, or returned for additional information. Approval defines the permitted scope; it is not unlimited permission to search or seize anything.
-5. **Execution and reporting:** officers carry out the authorized action and record what was found, seized, or done. Evidence and actions outside the authorization can be challenged later.
+Every address holds private interiors: two players can own units behind the same door without sharing a room, so a new resident always has somewhere to live and work.
 
-Emergency exceptions may exist for immediate threats to life or similarly urgent circumstances, such as a credible and imminent risk that evidence will be destroyed. These exceptions should be narrow, tied to a clear in-game trigger, and reviewable afterward. They must not become a general excuse for officers to bypass the warrant system.
+Competition happens over **district influence** and **landmarks**, such as the casino or the port authority. Both belong to the City where they are won. Influence is earned through activity and resets partially each season. Landmarks give prestige and bonuses for one season.
 
-If an officer enters or searches a property without a valid warrant or a recognized emergency justification, the action can be challenged. Depending on the circumstances, evidence obtained through the unlawful search may be ruled inadmissible, weakening or preventing the prosecution. This does not automatically erase other evidence that was obtained independently and lawfully. Serious or repeated misconduct may also trigger an internal investigation, disciplinary consequences, or loss of career standing.
+### 11.11 Seasons and Rankings
 
-The system must protect both sides from abuse. Criminal players should not be immune from investigation simply because evidence is difficult to obtain; law-enforcement players should not be able to repeatedly target someone on unsupported suspicion. Investigative actions, warrant requests, and evidence handling should be logged so that misconduct and procedural disputes can be reviewed.
+Standard Cities share 12-week seasons, each with a citywide storyline, new targets, and new equipment. Each City ranks its most notorious Dominions and crews and its most effective Precincts. A global ranking counts only activity in public Standard Cities, Official Cities included. Headquarters, case units, faction membership, and personal progression carry over between seasons. Standing starts again, and seat holders defend their seats at the first Succession.
 
-#### Arrest, Trial, and Sentencing
+### 11.12 Owner Conduct
 
-An arrest is a physical gameplay event, not merely a notification or temporary loss of control. When a suspect is successfully arrested, the character is transported into the custody system. The arrest begins the legal process, but it does not automatically establish guilt. The player should be informed of the alleged offenses and the status of the case.
+City names, descriptions, emblems, and news follow the game’s content rules and can be reported. The studio can remove content or delist a City. Owners cannot sell advantages, as set out in 13.1.
 
-A case proceeds to a trial or an equivalent in-game judicial review. The decision is based on the evidence gathered and the procedural validity of that evidence. The system should consider whether the evidence supports each alleged offense, whether it is admissible, and whether the prosecution has established the required case. A simple total evidence score should not be the sole determinant: evidence must be connected to the specific crime being charged. The final rules may be streamlined for playability, but the result must be understandable and reviewable.
+### 11.13 Drafting a City
 
-Possible outcomes include dismissal, acquittal, conviction on some charges but not others, or conviction on all supported charges. A conviction produces a sentence based on the seriousness of the offenses, the strength and admissibility of the case, relevant prior convictions, and defined aggravating or mitigating circumstances. Ordinary sentences use custody cycles, while the most severe convictions may result in life imprisonment or, in exceptional cases, the death penalty. These are judicial outcomes, not punishments that an individual police player can impose. The sentencing formula, eligible offenses, and charge catalog are unresolved design decisions.
+No City is rented or bought blind. Any owner of the game can open a **draft** for free, and every sale of a City starts from one.
 
-The system should distinguish pretrial custody from a sentence imposed after conviction. Pretrial detention must have a separately defined duration and gameplay treatment so that a player is not left waiting indefinitely for a case to resolve. Time already spent in custody may be credited toward a later sentence where the game's rules specify it.
+1. **Set up.** Choose the ruleset, archetype, size, and district count.
+2. **Explore.** Generate the City, fly over it, walk it, and view it on a map showing districts, targets, landmarks, and district traits. Regenerate as often as desired.
+3. **Edit.** In a Custom draft, place, move, or remove buildings, targets, security, roadblocks, and props, and see the result at once, with undo. A Standard draft offers validated seeds, and no edits.
+4. **Test.** Fill the draft with AI crews and officers at any population and run it alone or with invited friends. An accelerated simulation runs a week of City life in about an hour and reports heists per day, arrests, time to close cases, income spread, Counterweight levels, and districts nobody visits. Simulations show how the City plays, not how many people will join.
+5. **Decide.** Rent or buy the draft, or discard it.
 
-#### Custody and Prison Gameplay
+**What you saw is what you get.** Renting or buying creates exactly the City that was drafted, with its seed and edits, and the studio never regenerates or alters it. Custom owners can keep editing after purchase. Drafts are kept for 60 days after the last edit and can be shared as read-only previews, so an owner can show a City to an audience before committing.
 
-Prison is a playable environment in which arrested and convicted players physically remain in custody. It should create consequences without turning incarceration into a passive waiting room. Multiple prisoners may occupy the same prison environment, interact, take part in activities, form temporary alliances, and potentially plan escape attempts. The prison can support social, recreational, work, and progression activities, subject to the rules and security level of the facility.
+### 11.14 Administration
 
-The sentence is measured in **custody cycles**, not in years. A cycle represents one half of an in-game day: either the daytime period or the nighttime period. Two cycles therefore make one complete in-game day. The intended world clock is one full in-game day per one hour of real time, so each custody cycle is approximately 30 minutes in real time.
+Every owner holds administrator powers over their City, and can appoint co-owners, administrators, and moderators with narrower powers.
 
-For example, a sentence of **14 custody cycles** represents **seven in-game days**, or approximately **seven real-world hours** on the persistent game clock. This is a time conversion, not a requirement for the player to remain online for seven hours.
+| Role | Powers |
+|---|---|
+| **Owner** | Everything below, appointments, and the City’s earnings dashboard |
+| **Administrator** | Access control, settings allowed by the ruleset, scheduled events, announcements, City news, session size, AI fill, Succession time |
+| **Co-owner** | Owner powers, except transferring the City |
+| **Moderator** | Mute, kick, and temporary bans within the City |
 
-The world clock continues while the player is offline. Disconnecting does not pause the sentence, cancel the arrest, or release the character. When the player returns before the sentence has expired, the character is still in prison and the remaining cycles are recalculated against the persistent world clock. If the sentence expires while the player is offline, the player may return with the sentence completed and the character eligible for release. The player must never respawn outside prison merely because they disconnected while still serving a sentence.
+**Limits.** Administrators cannot view or alter evidence, cases, or verdicts. They cannot grant themselves money, items, rank, or seats, and cannot change another player’s Standard career. Administrator actions are logged and visible to the studio. A City ban never affects the player’s account elsewhere.
 
-While online and in prison, players may take part in prison activities that can reduce the remaining sentence. These may include assigned work, rehabilitation or training programs, and other approved activities. Participation is optional; the player can also allow the sentence to expire through the passage of in-game time. Activities provide a controlled reduction rather than an unlimited shortcut. The system imposes a maximum amount of time that can be removed within a given period, uses diminishing returns where appropriate, and prevents repetitive activity from reducing a long sentence to almost nothing in a single session. The exact cap and activity rewards are unresolved balancing decisions.
+## 12. Audience and Positioning
 
-The custody system supports three broad sentence outcomes:
+The core audience is adults who enjoy cooperative heist games and games where planning matters. The secondary audience is players drawn to detective work, deduction, and police roleplay.
 
-- **Fixed-term custody:** a sentence measured in a defined number of custody cycles. The sentence expires when the required cycles have elapsed, with eligible prison activities able to reduce the remaining time within established limits.
-- **Life imprisonment:** an indefinite sentence with no ordinary fixed release date. It is not necessarily an absolute guarantee that the character will remain imprisoned forever: the character may become eligible for release through sustained good behavior, completion of qualifying activities or rehabilitation programs, or a successful legal review or clemency process. Eligibility and release must be determined by explicit game rules rather than an arbitrary chance roll. A prison break is not a form of sentence reduction or legal release: a successful escape ends immediate custody only, leaves the life sentence in force, and makes the character a fugitive subject to recapture.
-- **Death penalty:** an exceptional sentence in which the convicted character is executed and permanently removed from active play. This is character-level permanent death: that specific character cannot respawn, be revived, restored, or returned to the player's roster. The player may continue with another available character or create a new one if they have an available slot. The death penalty should be limited to clearly defined, exceptionally serious offenses and require a valid judicial conviction; it must never be triggered by an ordinary PvP defeat, a police player's unilateral decision, or an unreviewed accusation.
+| Reference | What it does well | What Vigil & Vice adds |
+|---|---|---|
+| Grand Theft Auto and roleplay servers | Open city freedom and social stories | Police and justice enforced by game systems, without staff moderation or acting |
+| Payday series | Cooperative heist tension | Consequences that continue after the mission ends |
+| APB: All Points Bulletin | Criminals against enforcers in one city | Investigation and evidence as a second way to fight |
+| Battlefield rented and player-hosted servers | Communities with their own rules and a server browser | A city that remembers its crews, cases, and territory |
 
-A permanent character death is a major loss, so the game must make the stakes explicit before the player enters activities that can expose the character to a death-penalty conviction. The legal process must also provide strong safeguards against mistaken identity, invalid evidence, procedural abuse, and technical failures. The list of eligible offenses, review or appeal rules, and treatment of account-wide unlocks after permanent character death remain unresolved.
+The comparison with Grand Theft Auto is one of genre. Where GTA invests in the world, Vigil & Vice invests in the systems between players.
 
-Prison activities should offer meaningful reasons to remain engaged without making imprisonment more profitable or rewarding than avoiding arrest. They may provide modest progression, social opportunities, or limited benefits, but should not become a superior source of money, equipment, or power compared with the criminal career outside prison. The prison experience should be consequential but not deliberately tedious.
+## 13. Business Model
 
-#### Prison Breaks, Prison Raids, and Recapture
+### 13.1 Principles
 
-Prisoners may attempt individual or coordinated escapes when the prison mode, security state, and available opportunity permit it. A successful escape ends the character's immediate custody but does not erase the original conviction or the remaining sentence. The escaped player becomes a fugitive and may be pursued by law enforcement. If recaptured, the player returns to custody and must serve the outstanding sentence; escape-related offenses or additional penalties may also apply under the sentencing rules.
+- **One purchase for the game.** It includes Official Cities and a Home City.
+- **Skins only.** Beyond the game itself, real money buys cosmetic skins and City rental or ownership, and nothing else. No purchase affects money, equipment, rank, progression speed, evidence, or odds. In-game money cannot be bought with real currency.
+- **No loot boxes.** Every paid item shows exactly what it is.
+- **Casinos use in-game money only.** Real currency cannot be deposited, staked, or won, and casino prizes are never cosmetics.
+- **No advantages for sale.** Owners cannot charge real money for entry, roles, items, or advantages.
 
-Prison breaks can also be initiated from outside. Criminal players may organize and carry out a **prison raid** to free one or more incarcerated players. These operations turn the prison into a contested location and create a direct reason for criminals and law enforcement to clash beyond ordinary street pursuits. A raid may involve reaching the facility, overcoming its security, locating the intended prisoner, opening or disabling the appropriate custody barriers, and helping the prisoner reach an escape route. The exact objectives and available approaches depend on the prison's security level and the type of operation.
+### 13.2 Cosmetic Skins
 
-A prison raid should be a structured PvP activity with clear objectives and counterplay, not unrestricted permission to attack a prison at any time. Law-enforcement players should be able to receive alerts, reinforce the facility, protect prisoners and staff, secure escape routes, and attempt to recapture escapees. Criminal attackers should face meaningful risks, including reinforcements, lockdowns, and the possibility of arrest. Prisoners who do not wish to participate in a raid or escape should not be forced into an involuntary breakout; the system should provide clear participation rules and protect unrelated prisoners from having their custody status changed without an opportunity to respond.
+Skins cover clothing, vehicle and weapon finishes, headquarters décor, and faction livery. They belong to the account and work in every City. A skin gives no concealment or recognition bonus: witnesses, cameras, and the evidence system treat it as the character’s normal appearance.
 
-A successful rescue removes the target from immediate physical custody, but it does not erase the conviction or outstanding sentence. The rescued character becomes a fugitive and can be arrested again. Helping someone escape may also create separate legal exposure for the rescuers if the operation is detected and evidence supports charges. A failed raid may lead to arrests, additional security, or other proportionate consequences.
+### 13.3 The City Partner Program
 
-Escape opportunities should involve risk, preparation, and counterplay. They should not allow prisoners to bypass the custody system through a simple menu action or disconnect. A failed attempt may trigger additional security, loss of privileges, or a separate penalty, but consequences should be proportionate and clearly communicated. Prison breaks and outside prison raids can create PvP objectives for law-enforcement players, while prison security and escape gameplay must remain fair to players who are not participating in the attempt.
+Rented and Owned Cities earn their owners a share of the revenue they generate. Official Cities and Home Cities do not.
 
-#### Career Progression Beyond the Police
+A streamer or community leader who rents or buys a new City and brings an audience to the game earns from those players, while the studio gains new players, cosmetic buyers, and long-term communities.
 
-The law-enforcement career should extend beyond ordinary policing. As players advance, they may qualify for higher-level institutions and extraordinary branches of the game's fictional world. Possible paths include:
+**Two revenue streams**
 
-- **Police leadership:** rising through the ranks and eventually commanding a precinct or a larger law-enforcement operation.
-- **Military service:** transferring into a military career with access to larger-scale operations, specialized units, and command responsibilities.
-- **Secret intelligence agencies:** becoming an agent who handles covert investigations, high-priority threats, and classified assignments.
-- **Superhuman programs:** joining a fictional program that gives the player the opportunity to become a superhero or another enhanced operative.
-- **Superhero command:** taking a leadership role in which the player can coordinate, assign, or command superhero characters and extraordinary response units during major threats.
+1. **Acquisition.** The net revenue from game purchases by new players who arrive through the City’s invitation link or code. A purchase counts when it is the buyer’s first and takes place within 30 days of using the link.
+2. **Cosmetics.** The net revenue from skins bought while the buyer is in the City.
 
-These should be meaningful career branches rather than simple cosmetic titles. Each path should introduce new responsibilities, activities, and ways to interact with the open world. A player who reaches a command position should gain strategic tools and authority, while still having opportunities to participate directly when appropriate.
+**Reference share**
 
-#### PvP Encounters and Objectives
+| Active residents per month | Share of net revenue |
+|---|---|
+| Up to 249 | 10% |
+| 250 to 499 | 15% |
+| 500 or more | 20% |
 
-The central PvP scenario is an evolving conflict between criminal activity and the players responsible for responding to it. For example, one group of players may begin a bank robbery while law-enforcement players receive an emergency call. The criminals attempt to complete the heist and escape; the officers attempt to intervene, protect civilians, and arrest or stop the suspects.
+Net revenue is revenue after platform fees and taxes. Payments are made monthly, after a 30-day hold for refunds. Owners can apply earnings against rental and ownership fees. Co-owners can split earnings as they choose. Every cosmetic purchase tells the buyer that part of it supports the City’s owner.
 
-Not every encounter needs to be a direct shootout. Some incidents may involve investigation, pursuit, containment, negotiation, rescue, or securing an area. The system should support different levels of escalation based on the criminals' actions and the type of event.
+**Fair play.** Refunded and charged-back purchases do not count. Purchases by the owner or by linked accounts do not count. Unusual patterns are reviewed, and earnings can be withheld for breaches of Owner Conduct.
 
-#### High-Tier PvP and Extraordinary Roles
+### 13.4 The City Ledger
 
-At the highest levels, PvP can expand beyond criminals and conventional police. Military units, intelligence agents, superheroes, and extraordinary threats may become playable or commandable roles. A highly advanced law-enforcement player might control a superhero character directly or command a superhero response team against a criminal organization that has reached an extreme threat classification.
+Each City keeps a ledger of what was sold there: each skin, the number of players who bought it, the net revenue attributed, the owner’s share, and the status of that share (held, payable, or paid). Owners see aggregate figures and never the identities of buyers. Entries cannot be edited and are open to the studio for audit. The same ledger records acquisition purchases.
 
-These roles require careful matchmaking and balancing. An ordinary criminal player should not be placed in a hopeless encounter against an overwhelmingly powerful superhero simply because another player has accumulated more hours. High-tier encounters should use appropriate threat brackets, special events, or clearly signposted escalation so that extraordinary powers remain exciting without making the rest of the online game unfair.
+## 14. After Launch
 
-#### Rewards and Progression for Both Sides
+Expansions deepen the conflict between the two careers:
 
-Criminal and law-enforcement players both need long-term progression. Criminals earn money, valuable items, organizational resources, and influence by completing objectives. Law-enforcement players earn experience, rank, access to specialized equipment, and greater authority by responding to incidents and completing their assignments.
+1. **Player corruption:** recruiting player officers as sources, leaking information, and internal affairs investigations.
+2. **Undercover operations:** opt-in missions where a player officer infiltrates a crew that has accepted the risk.
+3. **New archetypes:** an island resort, a northern port, and a mountain city, each with new target templates.
+4. **Local co-op:** split-screen for two players in the Home City.
+5. **Crisis Nights:** a separate, opt-in mode where the City goes completely off the rails with experimental weapons, masked vigilantes, and a very large creature on the loose. It is also available as a preset for Custom Cities. Nothing that happens there affects the Standard career.
 
-Both sides should receive rewards for meaningful participation, not only for getting the final arrest or personally taking down an opponent. Objectives such as protecting hostages, preventing an escape, securing evidence, completing the robbery, supporting teammates, or successfully withdrawing should all be considered where appropriate.
-
-#### Fairness, Matchmaking, and Player Conduct
-
-Because the two sides have different abilities and objectives, PvP needs clear rules and balancing. The game should account for team size, character progression, equipment, and the power difference between career tiers. AI-controlled support can help keep encounters playable when a session has too few human participants. Matchmaking or session rules should avoid placing highly advanced characters against beginners without safeguards.
-
-The design should also address griefing and faction abuse. Players should not be able to repeatedly disrupt unrelated activities without consequence, and law-enforcement players should have clear objectives and conduct rules. The goal is to create an ongoing rivalry between two playable careers, not an environment where one side can ruin the experience for the other.
-
-### 10.5. Progression and Balance Across Modes
-
-Economic and character progression should work across the supported formats. Criminal operations must not become dependent on a full group, and solo players should not have to repeat activities disproportionately more often just to keep up with players who operate as a team.
-
-The number of participants may influence the scale, division of roles, and difficulty of operations, provided that rewards and expenses remain balanced. Online PvP progression should also reward different contributions and prevent the highest ranks from becoming an automatic victory over lower-ranked players.
-
-## 11. Arsenal, Vehicles, and Customization
-
-Players can build and customize their own arsenal, acquire equipment, upgrade vehicles, and develop resources suited to their preferred play style.
-
-Access to new equipment categories follows progression. The gear needed for simple activities will not be sufficient for every advanced operation, and some special items may only be obtained through specific objectives.
-
-Customization should support both player expression and gameplay needs. Upgrades must have understandable effects and costs that are appropriate to their benefits.
-
-## 12. Territorial Expansion and Global Domination
-
-The ultimate goal is to build the greatest criminal empire in history. This achievement cannot be measured only by the amount of money accumulated.
-
-Four main indicators represent the scale of the empire:
-
-- **Wealth:** financial assets, available cash, and accumulated resources.
-- **Influence:** power exercised over organizations, institutions, and sectors of the fictional world.
-- **Territory:** regions and properties controlled or influenced by the organization.
-- **Threat:** the level of danger the player represents to society and the authorities.
-
-These indicators can advance at different rates. A player may have enormous wealth but little influence; control important regions while facing intense opposition; or represent a global threat without directly controlling every territory.
-
-Expansion must be visible in the world. The map, available activities, presence of organizations, and authorities' responses should reflect the empire's growth.
-
-## 13. Tone and Identity
-
-**Vigil & Vice** blends crime, exaggerated action, satire, and fantastical elements. The early game may feature relatively recognizable situations from a criminal sandbox, while the later stages lead to deliberately absurd events.
-
-That contrast is part of the game's identity: players may go from a modest robbery to an international operation involving a secret facility and a gigantic creature.
-
-Superheroes and monsters should be established as part of the fictional universe's reality, rather than appearing as isolated jokes with no context. Each extraordinary response should change the situation and create a different gameplay experience.
-
-## 14. Balancing Principles
-
-To keep the concept entertaining over many hours, several considerations are important:
-
-- **Rising costs must not become repetitive busywork.** Maintenance should create decisions, not force players to repeat the same activity indefinitely.
-- **Larger operations must offer proportionate rewards.** Players should understand why taking greater risks is worthwhile.
-- **Progression needs variety.** Advancement cannot depend only on robbing a bigger target each time; items, influence, territory, and upgrades should also open new paths.
-- **Failure must be recoverable.** A failed operation may have consequences, but it should not erase long-term progress without a reasonable path to recovery.
-- **Single-player must be complete.** Players should not be forced to find partners to enjoy the game's main systems.
-- **Extraordinary events must retain their impact.** Superheroes and monsters should be memorable interventions, not ordinary occurrences.
-- **Freedom must remain in the late game.** Reaching the global stage should not end the sandbox or remove the possibility of exploring and taking on activities.
-- **Both PvP factions must be fun to play.** The police career needs its own meaningful progression and objectives, rather than existing only as a reaction to criminal players.
-- **Power progression must be balanced.** High-rank officers, military units, secret agents, and superheroes should add new possibilities without making lower-tier PvP encounters automatically unwinnable.
-- **Character consequences must be clear and contained.** Arrest, fixed-term custody, life imprisonment, and permanent character death must have distinct rules. Multiple character slots provide alternate ways to play, but must not erase the consequences attached to an individual character.
-- **Prison conflict must support both sides.** Prisoners and outside criminal players should have meaningful escape and rescue opportunities, while law-enforcement players need fair warning, defensive objectives, and counterplay.
-- **Heists must reward skill and coordination.** Planning, stealth, crew roles, hostage management, surveillance, and adapting to unexpected events should matter to the outcome.
-
-## 15. Summary of the Concept
-
-**Vigil & Vice** is a third-person open-world action sandbox built around criminal empire management and an asymmetric online conflict between criminal and law-enforcement careers. The criminal progression moves from small-scale offenses to international operations, with growth measured through wealth, influence, territory, and threat. Expansion unlocks greater opportunities but increases recurring operating costs, creating an ongoing need to balance investment, maintenance, and risk.
-
-The world responds through two distinct systems: wanted level represents immediate pursuit, while threat classification represents the broader danger posed by a criminal player and their organization. Responses can escalate from conventional police to military and government forces, secret organizations, superheroes, and gigantic creatures. The tone combines recognizable criminal activity with satire, exaggerated action, and established fantastical elements.
-
-The game supports single-player, online co-op, local co-op, and online PvP. The criminal sandbox is playable alone or cooperatively; online PvP adds a separate law-enforcement career with rank-gated authority, investigations, warrants, arrests, judicial review, and progression into specialized and extraordinary institutions. Characters maintain individual legal and career states. Multiple character slots allow players to continue with another character while one is in custody, without cancelling the imprisoned character's sentence.
-
-Prison is a persistent playable custody environment. Fixed-term sentences use custody cycles tied to the persistent world clock; life imprisonment has no ordinary release date; and the death penalty permanently removes the convicted character after a valid judicial process. Prison breaks and outside raids can end immediate custody, but do not erase convictions or outstanding sentences. Escaped or rescued characters remain fugitives and can be recaptured.
-
-The world is pre-designed rather than player-built. Players acquire existing properties and customize their interiors, but do not construct buildings or neighborhoods from scratch. The game does not rely on a linear campaign: progression and the player's choices generate the long-term experience.
-
-**The player isn't trying to save the world. They're trying to conquer it.**
 ---
 
-## 16. Unresolved Design Decisions
-
-The following design decisions remain unresolved and must be settled before the concept can serve as a complete production specification:
-
-1. **Geographic structure:** one large continuous region, several connected cities, or separate maps.
-2. **Local co-op format and integration:** split-screen or shared camera, maximum player count, supported platforms, and whether local players can join online PvP sessions.
-3. **Online co-op persistence:** how bases, organizations, item ownership, and reward sharing work between participants.
-4. **Economic model:** amounts, expense frequency, maintenance limits, and financial recovery systems.
-5. **Activities and operations:** crime catalog, objective variety, and unlock structure.
-6. **Heist design:** the range of stealth and loud approaches, crew roles, hostage systems, surveillance, and dynamic mission events.
-7. **Rival organizations:** how competing groups contest influence and territory with the player.
-8. **PvP structure:** open-world versus instanced encounters, session sizes, matchmaking, faction rules, and how criminal events generate law-enforcement calls.
-9. **Law-enforcement progression:** exact ranks, responsibilities, and access requirements for precinct command, military service, intelligence agencies, and superhero branches.
-10. **Judicial rules and evidence:** exact evidence types, standards for search and arrest warrants, judicial review, emergency exceptions, admissibility rules, and how misconduct is investigated.
-11. **Custody and sentencing balance:** the charge catalog, sentence formula, pretrial detention rules, activity-based sentence reduction caps, prison capacity, prison-session structure, life-sentence release criteria, death-penalty eligibility and safeguards, and the consequences of escape and recapture.
-12. **Multiple-character progression:** starting and maximum character slots, account-progression unlock thresholds, which unlocks or assets are account-wide, character-specific property and inventory rules, and restrictions on transfers between characters.
-13. **Prison raids and rescue rules:** which prisons can be raided, how raids are initiated and matched, how inmates opt into or are protected from rescue attempts, prison security responses, and the legal consequences for rescuers.
-14. **Property persistence and access:** whether different players can own separate instanced interiors in the same building, how crew-shared properties work, how access permissions are managed, and how authorized police actions interact with owned properties.
-15. **Endgame content:** how to keep progression interesting after the player achieves global influence.
-16. **Morality, corruption, and double-agent systems:** how conduct and loyalty are tracked separately from career; which roles can become corrupt or go undercover; how infiltration, trust, exposure, detection, rewards, and penalties work; and which activities require explicit player consent or dedicated sessions.
-17. **The universe's visual and narrative identity:** names of cities, institutions, superheroes, creatures, and fictional organizations.
-
-These are unresolved design decisions, not established game rules. Until they are specified, implementation and scene-level design must not assume answers to them.
+**Criminals build their power. Detectives take it apart. The city remembers both.**
