@@ -69,7 +69,7 @@ Pedestrians and traffic come from a small set of archetypes, such as commuter, s
 - **Crowds** provide cover and slow pursuits.
 - **Shopkeepers and employees** follow shifts, closing times, and routines that make casing worthwhile and insiders valuable.
 
-Citizens have no individual personalities or life stories, and schedules are simple: day and night, rush hour, shift change. Named recurring AI figures appear only where a system needs them, such as insiders, informants, hired specialists, and, where AI fill is on, crime bosses. City news turns notable events into headlines.
+Citizens have no individual personalities or life stories, and schedules are simple: day and night, rush hour, shift change. Named recurring AI figures appear only where a system needs them, such as insiders, informants, fixers, hired specialists, and, where AI fill is on, crime bosses. City news turns notable events into headlines.
 
 ### 4.4 Places
 
@@ -89,6 +89,15 @@ Enterable places are those with a function. Everything else is a shopfront or an
 Players create a character with an appearance, a name, and an optional background. A cover job or a front business gives a criminal an everyday identity, and rank, uniform, and Precinct give an officer one. Phones, radios, and proximity chat are part of the world and leave traces. A character’s criminal record or case history forms the story so far. Factions have names, emblems, and ranks of their own.
 
 Custom Cities can enable roleplay rules, such as naming conventions and communication restrictions.
+
+**Starting out.** After creation, the player picks a career, and the first session begins in a place that belongs to it: an alley for a criminal, a squad room for an officer (see 9.1 and 10.1). Both openings follow the same rules.
+
+- **Private and protected.** The opening is played in a private instance built from the streets of the City the player has joined, never a Home City, with AI civilians and opponents. It creates no traces, cases, or records, and other players cannot interfere, apart from new players of the same career who are placed together.
+- **Real at the end.** It ends at the first real mission, when the player steps into the shared session and consequences begin.
+- **Paced by skill.** Each step advances when the player shows the skill, so a fast player finishes sooner.
+- **Skippable.** A player who has finished one opening can skip the other, and a refresher stays available.
+- **Quick Play.** A player who does not choose a City is placed in a populated Official City.
+- **Custom rules.** In a Custom City, the City’s rules apply from the first real mission.
 
 ### 4.6 Scale
 
@@ -213,7 +222,24 @@ Disconnecting during a chase or raid leaves the character in the world for 60 se
 
 ## 9. Criminal Career
 
-### 9.1 Progression
+### 9.1 The First 30 Minutes
+
+A criminal begins with nothing. The opening is a street education that teaches by doing, leaves room to improvise, and gives few instructions. It ends at the first real score.
+
+| Time | Where | What happens | What it teaches |
+|---|---|---|---|
+| 0–3 min | **The alley** | The player wakes in an alley at dawn with a cracked phone, a few dollars, and one contact: a Fixer. Searching pockets, bins, and doorways yields the first items. | Movement, interaction, inventory |
+| 3–9 min | **The block** | The Fixer sends a first hustle: collect a bag from the back door of a closed shop and carry it to a corner. A shopkeeper’s awareness, a neighbor filming, and a camera make it risky. A local tough demands a cut, and the player can pay, fight, or run. | Stealth and awareness states, carrying loot, threat and combat |
+| 9–13 min | **The debrief** | The Fixer lays out what the player left behind: a boot print, a face on the camera, a witness. The player earns a first payment and buys gloves and a mask on the black market. | The five trace types and their countermeasures |
+| 13–19 min | **The bar** | The Fixer’s bar is the player’s first social hub. Other new criminals gather there, and partnerships can begin. A player who is alone can hire an AI specialist. The Fixer explains the tiers and offers a first real score. | Partnerships, hiring, buying equipment |
+| 19–25 min | **The target** | The crew cases a copy of a pawn shop: shift times, a camera, one guard. In the back room of the bar, it plans on a table: entry, roles, a vehicle, and the getaway. It picks or steals a vehicle. | Casing, planning, driving |
+| 25–30 min | **The first score** | The crew leaves the bar and steps into the shared session. The prompts stop. The pawn shop is a real target, and the traces, witnesses, and case that follow are real. | Everything above, without help |
+
+**Failure costs nothing in the opening.** A player caught during the hustle is released by the Fixer with a warning and a preview of what custody would cost.
+
+**After the first score.** The proceeds rent the crew’s first garage, which becomes its headquarters.
+
+### 9.2 Progression
 
 | Tier | Organization | Typical targets | New systems |
 |---|---|---|---|
@@ -222,13 +248,13 @@ Disconnecting during a chase or raid leaves the character in the world for 60 se
 | **3. Cartel** | Presence across districts | Armored convoys, casino, port customs | Rival crews, territory, corrupt AI contacts |
 | **4. Network** | Citywide power | Federal reserve vault, military research depot | Multi-district operations, the bid for a Dominion seat |
 
-### 9.2 Headquarters and Crew
+### 9.3 Headquarters and Crew
 
-Each criminal owns a separate organization and headquarters. Crews agree on the split of each score in the planning room. The headquarters begins as a rented garage with a basic planning table, and grows through interior upgrades: a full planning room, armory, workshop, vehicle bay, laundering office, and lounge. Each room adds a real capability.
+Each criminal owns a separate organization and headquarters. Crews agree on the split of each score in the planning room. The headquarters begins as a rented garage with a basic planning table, rented with the proceeds of the first score, and grows through interior upgrades: a full planning room, armory, workshop, vehicle bay, laundering office, and lounge. Each room adds a real capability.
 
 Hired specialists have skills, fees, personalities, and loyalty. An underpaid or abandoned specialist may quit, demand more, or talk to the police.
 
-### 9.3 Economy
+### 9.4 Economy
 
 Upkeep is charged once per **business day**, which equals 45 minutes of active criminal play. Time offline or in custody does not count.
 
@@ -245,11 +271,11 @@ Money is one reward among several. Specific jobs yield blueprints, insiders, cod
 
 **Insolvency** suspends services gradually: first research, then specialists, then front businesses. Small jobs remain available and cost nothing to prepare. Paying the debt restores what was suspended.
 
-### 9.4 The Criminal’s Code
+### 9.5 The Criminal’s Code
 
 How a crew behaves changes how the city treats it. A crew that avoids harming civilians finds fewer willing witnesses and more willing insiders. A violent crew collects protection money faster and attracts informants. No code grants legal immunity.
 
-### 9.5 Operations
+### 9.6 Operations
 
 Heists are bursts. Operations are slow burns that run for days and make money with every cycle. They unlock at the Syndicate tier and grow with each tier after it.
 
@@ -270,16 +296,20 @@ Heists are bursts. Operations are slow burns that run for days and make money wi
 
 ### 10.1 The First 30 Minutes
 
-The first session is a guided mission with AI suspects. It teaches the full police loop and requires no other player.
+An officer begins as a rookie in a Precinct. The opening is a structured process in which each station teaches one part of the job. It ends with the first real case.
 
-| Time | Activity |
-|---|---|
-| 0–5 min | Training: movement, restraints, evidence collection |
-| 5–12 min | Respond to an AI store robbery and make an arrest or pursue |
-| 12–22 min | Work the scene, find that a second suspect escaped, and identify them |
-| 22–30 min | Request a warrant and lead the search of the suspect’s apartment |
+| Time | Where | What happens | What it teaches |
+|---|---|---|---|
+| 0–3 min | **The squad room** | The player wakes in a chair in the squad room of the Precinct chosen at creation. The desk sergeant issues an ID and a personnel file and points to a locker. Rookies starting at the same time share the room and can form a unit. | Movement, interaction, radio |
+| 3–7 min | **Orientation** | A sergeant briefs the rookie class on the state of the City: which Dominion is under Watch, the Precinct’s recruitment bonus, and the rules of engagement. | The factions, Counterweight, rules of force |
+| 7–12 min | **Locker and drills** | The player collects a sidearm, less-lethal tools, restraints, and an evidence kit. In the drill room, instructors teach arrest and restraint, then run a decision drill: a suspect reaches for a phone, and the player chooses lethal force, less-lethal force, or holding fire. | Arrest and surrender, use of force and its effect on merit |
+| 12–16 min | **The lab** | In a mock crime scene, the player collects one trace of each of the five types and builds a case board. The instructor shows the court’s thresholds: two independent trace types for a search, three for an arrest. | Traces and warrants |
+| 16–26 min | **Ride-along** | The player rides with an AI field training officer and answers a store burglary call. The suspect flees, and the player pursues or arrests. At the scene, the player collects traces, identifies a second suspect, requests a warrant, and searches the suspect’s apartment. The verdict screen shows what convicted. | Driving, pursuit, scene work, the full loop |
+| 26–30 min | **The first case** | The training officer stays at the curb. The player steps into the shared session and takes a real case from the Precinct’s board. | Working alone |
 
-Afterward, the new officer chooses a Precinct. The browser highlights the one currently recruiting.
+**Choosing a Precinct.** The Precinct is chosen at creation. The selection screen shows each Precinct’s size and active bonuses, so recruiting Precincts are easy to see.
+
+**The first case.** It is drawn from the City’s open cases, so it may connect to the actions of other players. If none exists, a minor incident is generated for the rookie, even where AI fill is off. It pays full merit, and the Precinct’s recruitment bonus applies from the first minute.
 
 ### 10.2 Progression
 
@@ -328,7 +358,7 @@ A City that uses the Standard ruleset is a **Standard City**, whether it is Offi
 
 **Earnings.** Owners of Rented and Owned Cities share in the revenue those Cities bring in (see 13.3). They also hold administrator powers (see 11.14).
 
-The Home City is a private space for learning and playing with friends. It has no Dominions or Precincts, and AI fill is always on.
+The Home City is a private space for practice and for playing with friends. It has no Dominions or Precincts, and AI fill is always on.
 
 ### 11.2 Sessions
 
@@ -375,7 +405,7 @@ Civilians, guards, routine police response, and hired specialists are part of th
 
 ### 11.5 Meeting Partners
 
-Co-op starts in the street. A player who walks up to another can offer a partnership. If the other player accepts, they become partners: criminals form a crew of up to 4, and officers form a unit of up to 3. Partners stay on each other’s list and agree on the split of each score before it starts.
+Co-op starts in the street. A player who walks up to another can offer a partnership. If the other player accepts, they become partners: criminals form a crew of up to 4, and officers form a unit of up to 3. Partners stay on each other’s list and agree on the split of each score before it starts. Partnerships can also begin during the openings, where new players of the same career are placed together when possible.
 
 An offer is delivered only to a player in the same career. Otherwise the sender sees the same “no answer” as for an ignored offer, so partnership requests cannot be used to unmask criminals. Players can block others or turn offers off.
 
@@ -394,7 +424,7 @@ Each City holds several competing factions on each side, so the power at the top
 **Precincts** are the law’s factions. Each has one seat, the Chief, and a member limit.
 
 - **Choosing a Chief.** A weekly Review selects the Commander with the best merit record. A Chief can be removed for misconduct.
-- **Membership.** Every officer belongs to one Precinct and can change once per season. Members share a central archive of closed cases, training, and recruitment support.
+- **Membership.** Every officer chooses a Precinct at creation and can change once per season. Members share a central archive of closed cases, training, and recruitment support.
 - **Rivalry.** Precincts compete in rankings for merit and closed cases, and recruit new officers with the bonuses described in 11.7.
 - **Task forces.** The Chief of the lead Precinct on a Dominion under Watch directs the task force against it. When evidence in a case points to a Dominion, the case goes to that task force, and its members rotate.
 
